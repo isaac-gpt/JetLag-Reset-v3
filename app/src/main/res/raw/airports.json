@@ -1,0 +1,44 @@
+[
+{
+"code": "YVR",
+"city": "Vancouver",
+"country": "Canada",
+"name": "Vancouver International Airport",
+"timezone": "America/Vancouver"
+},
+{
+"code": "JFK",
+"city": "New York",
+"country": "USA",
+"name": "John F. Kennedy International Airport",
+"timezone": "America/New_York"
+},
+{
+"code": "LHR",
+"city": "London",
+"country": "United Kingdom",
+"name": "Heathrow Airport",
+"timezone": "Europe/London"
+},
+{
+"code": "CDG",
+"city": "Paris",
+"country": "France",
+"name": "Charles de Gaulle Airport",
+"timezone": "Europe/Paris"
+},
+{
+"code": "HND",
+"city": "Tokyo",
+"country": "Japan",
+"name": "Haneda Airport",
+"timezone": "Asia/Tokyo"
+},
+{
+"code": "DXB",
+"city": "Dubai",
+"country": "United Arab Emirates",
+"name": "Dubai International Airport",
+"timezone": "Asia/Dubai"
+}
+]
